@@ -85,7 +85,7 @@ node scripts/pdf.js examples/showcase/ai-exports-report.html out/ai-exports
 | Preview | Renders each page and a contact sheet through PowerPoint or LibreOffice, then reviews claim, emphasis and reading order page by page | `scripts/preview.js` |
 | Print | Prints the report to PDF with Chrome, Edge or another Chromium browser and warns about underfilled pages, split figures or tables, a section ending stranded on the next page, and right-edge overflow | `scripts/pdf.js` |
 
-Delivery separates four evidence layers: programmatic checks, actual previews, editing a native chart in PowerPoint, and target-reader comprehension. Checks cover supported structure, source-number matching and fit diagnostics, not full fact checking. Record the software and viewing conditions for previews; native editing requires actually changing a value in PowerPoint. Without target-reader feedback, report content review and leave comprehension unverified. Mark unavailable tools or viewing conditions as blocked or unverified and retain completed artifacts. See [delivery evidence](SKILL.md#交付證據) (Traditional Chinese).
+Delivery separates two evidence layers: programmatic checks and actual previews. Checks cover supported structure, source-number matching and fit diagnostics, not full fact checking. Record the software and viewing conditions for previews. Whether a native chart can be edited in PowerPoint and whether the target reader understood are things only a person can try, so when nobody has, the delivery ends by asking you to confirm both. Mark unavailable tools or viewing conditions as blocked or unverified and retain completed artifacts. See [delivery evidence](SKILL.md#交付證據) (Traditional Chinese).
 
 ## Working with it
 
