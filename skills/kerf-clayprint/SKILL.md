@@ -1,6 +1,6 @@
 ---
 name: kerf-clayprint
-description: "Clayprint 把文字稿做成簡報／PowerPoint 或連續閱讀的 HTML 報告，也為既有 PowerPoint、Word、Excel、HTML 的指定圖表或圖片換樣式。指定 Clayprint 風格時，可把已提供的資料做成獨立 SVG 證據圖，保留結論與來源。適用於內容視覺化；不適用於軟體或架構藍圖、只要大綱、圖片提示詞簡報。"
+description: "Clayprint 把文字稿做成簡報／PowerPoint 或連續閱讀的 HTML 報告，也為既有 PowerPoint、Word、Excel、HTML 的指定圖表或圖片換樣式，或把已提供的資料做成獨立 SVG 證據圖，保留結論與來源。只在使用者明確指定 Clayprint 或 Kerf 風格時使用；沒指定風格時不用。不適用於軟體或架構藍圖、只要大綱、圖片提示詞簡報。"
 ---
 
 # Clayprint
