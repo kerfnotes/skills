@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Clayprint](skills/kerf-clayprint/) | 把文字稿整理成提出判斷、附上來源的 PowerPoint 簡報或 HTML／PDF 報告 | [從需要，到自己的工具](https://youtu.be/dIQ2amlA6HY) |
 | [Wordprint](skills/kerf-wordprint/) | 在本機把錄音轉成逐字稿，附時間戳與說話者標記 | 製作中 |
-| [Power Map](skills/kerf-power-map/) | 職涯策略軍師：用三本書的框架看懂誰拍板、這局該合作還是該硬，給能寄的稿或下一步，附一張權力地圖 | 尚無介紹影片 |
+| [Power Map](skills/kerf-power-map/) | 職涯策略軍師：用三本書的框架看懂誰拍板、這局該合作還是該硬，給能寄的稿或下一步，需要時附權力地圖 | 尚無介紹影片 |
 
 ## 可以怎麼用
 

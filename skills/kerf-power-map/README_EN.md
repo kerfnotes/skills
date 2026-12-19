@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/images/logo.svg" width="112" alt="Power Map" />
   <h1>Power Map</h1>
-  <p><b>A career strategist on your side: see who really decides, whether to cooperate or get hard, and get a power map.</b></p>
+  <p><b>A career strategist on your side: see who really decides, whether to cooperate or get hard, with a map when useful.</b></p>
   <p><a href="README.md">繁體中文</a> · English</p>
   <a href="https://github.com/kerfnotes/skills/stargazers"><img src="https://img.shields.io/github/stars/kerfnotes/skills?style=flat-square" alt="Stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License"></a>
@@ -9,31 +9,13 @@
   <a href="https://www.youtube.com/@kerfnotes"><img src="https://img.shields.io/badge/YouTube-Kerf-red?style=flat-square&logo=youtube" alt="YouTube"></a>
 </div>
 
-## What it is
+## What it does
 
-Power Map is a career strategist for people who work in organisations, senior executives included, with the same depth for everyone. When you are stuck between a manager, a peer or another department, or deciding whether to take an offer or change careers, it reads your situation through the frameworks of *Power*, *Getting to Yes* and *The Dictator's Handbook*: who really decides, whom they rely on to stay in place, who cannot do without whom. Then it judges whether this game calls for cooperation, or for facing the power reality and getting hard.
-
-It is on your side but does not flatter you. If your reading rests on thin evidence, is driven by an old grudge, or is so polite it invites the other side to take more, it says so and shows why. The first read of a situation comes with a power map, so you can see the game at a glance instead of digging through paragraphs.
+Power Map draws on *Power*, *Getting to Yes* and *The Dictator’s Handbook* to work out who can change a decision, whose support they need and what saying yes would cost them. Sometimes the very thing that gives you leverage keeps you stuck.
 
 ## What you get
 
-The shape of the reply follows what you will use it for, but every reply has:
-
-- **The conclusion**: cooperate or get hard, and why.
-- **Where you may be wrong**: a direct challenge to your judgement, with the grounds.
-- **The three questions**, as plain-language headings so you can check the reasoning:
-  1. Who decides, and whom do they rely on to stay in place?
-  2. What do they see, and who cannot do without whom?
-  3. In the other side's eyes, what does saying yes or no cost, and what are each side's fallbacks?
-
-  When the decision is in your own hands, such as whether to take an offer or change careers, you are the one deciding, and the questions become: on this path, whom do you rely on, who relies on you, and how real is your fallback? Other people in the picture show up inside those three questions.
-
-The rest depends on what you need:
-
-- **Words you can send, or a path to take**: if you need a message to send tonight, you get the draft and the judgement behind it, including what reading it out commits you to. If you need to decide your next move, you get the chosen strategy and why not the others, what to do in the next two weeks, where it is most likely to fail, and a fallback that is real; a stakeholder table when it helps.
-- **A map**: included on the first read; when you only need a message, it may be left out or cut down to the one line that matters.
-
-If you number your questions, it answers them one by one, still opening with the conclusion and the read. When something you know and it does not would flip the advice, it asks up to two questions before judging, and it reads any emails, documents or org chart you attach first. If you ask how to reply now, face a near deadline or will not reply again, it states its assumptions and answers anyway, asking back only about the one or two things that would change the answer. Follow-ups update only the judgements, drafts and map that changed.
+Ask for a reply and you get wording you can use without making commitments you never agreed to. Ask for a strategy and you get a recommendation, its trade-offs and what might change it. Ask for a map, or use one when a picture makes the relationships clearer. The examples below show possible answers.
 
 ## How to ask
 
