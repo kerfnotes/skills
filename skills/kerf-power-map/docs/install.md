@@ -12,7 +12,7 @@
 先檢查目的地：
 
 - 有 `references/map.md` 與 `references/books.md`：已是這一版，沿用它並重新檢查；更新版本屬於另一項工作。
-- 有 `references/board.md` 或 `references/method.md`：是 2026-10-23 前的舊版 Power Map。保留既有內容，回報路徑與舊版本狀態，請使用者決定要不要換成新版，不要直接覆寫。舊版在 repo 裡已改名為 `kerf-power-map-deprecated`。
+- 有 `references/board.md` 或 `references/method.md`：是 2026-10-23 前的舊版 Power Map。保留既有內容，回報路徑與舊版本狀態，請使用者決定要不要換成新版，不要直接覆寫。舊版在 repo 裡已改名為 `kerf-power-map-deprecated`，封存在 `archive/skills/`。
 - 包含其他內容、失效連結或無法確認來源：保留既有內容並回報路徑衝突，不覆寫既有 skill，也不執行清理指令。
 
 ## 2. 取得 skill 檔案
